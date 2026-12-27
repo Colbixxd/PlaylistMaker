@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Заглушка обложки трека -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="45dp"
+    android:height="45dp"
+    android:viewportWidth="45"
+    android:viewportHeight="45">
+    <path
+        android:pathData="M12,12h21v21h-21z"
+        android:strokeWidth="2"
+        android:strokeColor="#AEAFB4"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#AEAFB4"
+        android:pathData="M23,16h5v3h-3v7.5a3,3 0,1 1,-2 -2.8z" />
+</vector>
